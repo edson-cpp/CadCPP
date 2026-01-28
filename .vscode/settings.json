@@ -1,0 +1,6 @@
+{
+  "C_Cpp.formatting": "clangFormat",
+  "C_Cpp.clang_format_style": "{ BasedOnStyle: Google, BreakBeforeBraces: Attach, AllowShortBlocksOnASingleLine: true }",
+  "editor.defaultFormatter": "ms-vscode.cpptools",
+  "editor.formatOnSave": false
+}
